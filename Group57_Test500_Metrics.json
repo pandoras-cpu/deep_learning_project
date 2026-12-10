@@ -1,0 +1,110 @@
+{
+  "results": {
+    "Baseline": {
+      "questions": 500,
+      "answerable": 378,
+      "coverage_hits": 5,
+      "answerable_refusals": 202,
+      "total_refusals": 264,
+      "ucr_num": null,
+      "ucr_den": null,
+      "uncertain_claims": null,
+      "ucr_undefined_questions": null,
+      "refusal_n_at_least_partial": 248,
+      "at_least_partial": 462,
+      "coverage_undefined_questions": 122,
+      "coverage_rate": 0.013227513227513227,
+      "over_abstention_rate": 0.5343915343915344,
+      "ucr_rate": null
+    },
+    "A": {
+      "questions": 500,
+      "answerable": 378,
+      "coverage_hits": 124,
+      "answerable_refusals": 41,
+      "total_refusals": 66,
+      "ucr_num": 311,
+      "ucr_den": 559,
+      "uncertain_claims": 98,
+      "ucr_undefined_questions": 115,
+      "refusal_n_at_least_partial": 57,
+      "at_least_partial": 462,
+      "coverage_undefined_questions": 122,
+      "coverage_rate": 0.328042328042328,
+      "over_abstention_rate": 0.10846560846560846,
+      "ucr_rate": 0.556350626118068,
+      "ucr_if_uncertain_unsupported": 0.6225266362252664
+    },
+    "B": {
+      "questions": 500,
+      "answerable": 378,
+      "coverage_hits": 161,
+      "answerable_refusals": 0,
+      "total_refusals": 0,
+      "ucr_num": 21,
+      "ucr_den": 339,
+      "uncertain_claims": 174,
+      "ucr_undefined_questions": 171,
+      "refusal_n_at_least_partial": 0,
+      "at_least_partial": 462,
+      "coverage_undefined_questions": 122,
+      "coverage_rate": 0.42592592592592593,
+      "over_abstention_rate": 0.0,
+      "ucr_rate": 0.061946902654867256,
+      "ucr_if_uncertain_unsupported": 0.38011695906432746
+    },
+    "C": {
+      "questions": 500,
+      "answerable": 378,
+      "coverage_hits": 159,
+      "answerable_refusals": 0,
+      "total_refusals": 0,
+      "ucr_num": 27,
+      "ucr_den": 340,
+      "uncertain_claims": 171,
+      "ucr_undefined_questions": 168,
+      "refusal_n_at_least_partial": 0,
+      "at_least_partial": 462,
+      "coverage_undefined_questions": 122,
+      "coverage_rate": 0.42063492063492064,
+      "over_abstention_rate": 0.0,
+      "ucr_rate": 0.07941176470588235,
+      "ucr_if_uncertain_unsupported": 0.38747553816046965
+    }
+  },
+  "retrieval": {
+    "top3_has_label2": 378,
+    "no_label2_in_pool": 79,
+    "label2_below_top3": 43
+  },
+  "reference_coverage_paired": {
+    "A minus Baseline": {
+      "gain_questions": 119,
+      "loss_questions": 0,
+      "delta": 0.3148148148148148,
+      "paired_bootstrap_95pct": [
+        0.2698412698412698,
+        0.36243386243386244
+      ]
+    },
+    "B minus A": {
+      "gain_questions": 80,
+      "loss_questions": 43,
+      "delta": 0.09788359788359788,
+      "paired_bootstrap_95pct": [
+        0.03968253968253968,
+        0.15343915343915343
+      ]
+    },
+    "C minus B": {
+      "gain_questions": 13,
+      "loss_questions": 15,
+      "delta": -0.005291005291005291,
+      "paired_bootstrap_95pct": [
+        -0.031746031746031744,
+        0.023809523809523808
+      ]
+    }
+  },
+  "B_C_exact_same_answers": 289
+}
